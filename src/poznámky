@@ -1,0 +1,11 @@
+
+Enemy(hlavní)-- Fighter, Sorcerer, Beast
+Fighter(potomek)-- Knight
+
+           - Je to automatizovaný - na začátku hry vygenerujeme pole combatans to je pole objektů a v něm budou všechny postavy. Potom tam je ten cyklus takze to samo hraje za každou postavu a rovnou to i útočí na náhodnou postavu. 
+           Takhle se to opakuje dokud to nedosáhne limitu kol nebo je už jenom jedna postava živá.
+
+           Úpravy vyváženosti:
+           - nejvíce vyhrává Beast, zkusím mu zmenšit sílu útoku 
+           - po té zkusím vylepšit slabý útok sorcerer, protože vyhrává nejmín a jaho útok je fakt slabý
+           - přidal jsem silný útok Sorcererovym teď to je víc vyrovnaný.

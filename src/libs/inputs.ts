@@ -1,6 +1,10 @@
 import readlineSync from 'readline-sync';
 
-export function askNumber(promptText: string, min: number, max: number): number {
+export function askNumber(
+  promptText: string,
+  min: number,
+  max: number,
+): number {
   let n: number;
   do {
     process.stdout.write(`${promptText} <${min}; ${max}>: `);
